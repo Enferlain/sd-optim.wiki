@@ -8,10 +8,10 @@ This wiki provides detailed documentation, guides, and explanations for using sd
 
 ## Navigation
 
-*   **[[Getting Started]]**: Basic setup and installation.
-*   **[[Configuration]]**: Detailed explanation of `config.yaml` and `optimization_guide.yaml`.
-*   **[[Payloads]]**: How to configure prompts and generation settings.
-*   **[[Optimization Strategies]]**: Guidance on choosing optimizer settings, samplers, and acquisition functions.
-*   **[[Scoring]]**: Information about available image scorers and their configuration.
-*   **[[Merge Methods]]**: Documentation for supported `sd-mecha` merge methods and custom methods.
-*   **[[Advanced Usage]]**: Tips for advanced scenarios like recipe optimization.
+*   **[[01. Getting Started]]**: Basic setup and installation.
+*   **[[02. Configuration]]**: Detailed explanation of `config.yaml` and `optimization_guide.yaml`.
+*   **[[03. Payloads]]**: How to configure prompts and generation settings.
+*   **[[05. Optimization Strategies]]**: Guidance on choosing optimizer settings, samplers, and acquisition functions.
+*   **[[04. Scoring]]**: Information about available image scorers and their configuration.
+*   **[[06. Merge Methods]]**: Documentation for supported `sd-mecha` merge methods and custom methods.
+*   **[[08. Advanced Usage]]**: Tips for advanced scenarios like recipe optimization.
